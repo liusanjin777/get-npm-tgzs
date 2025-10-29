@@ -1,0 +1,13 @@
+/*
+
+!.gitignore
+!package-lock.json
+!package.json
+!tsconfig.json
+!README.md
+!LICENSE
+!/src
+!batch_upload.sh
+
+.dependencies
+dist
